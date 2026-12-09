@@ -1,0 +1,146 @@
+.mons-R {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.mons-M {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.mons-SB {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.mons-B {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 700;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.center {
+  padding-left: calc(50% - 400px);
+  padding-right: calc(50% - 400px);
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.header {
+  height: 800px;
+  background-color: #E1FF8F;
+  overflow: hidden;
+}
+
+.site {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.site__description {
+  margin: 196px 551px 0 120px;
+  display: flex;
+  flex-direction: column;
+  width: 770px;
+}
+.site__geeneral-title {
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+.site__text-start {
+  font-size: 24px;
+  width: 720px;
+  margin-bottom: 48px;
+}
+.site__letsGoBtn {
+  width: 250px;
+  height: 66px;
+  background-color: #202027;
+  color: #fff;
+  font-size: 24px;
+  border-radius: 60px;
+}
+.site__nav-menu {
+  height: 90px;
+  background-color: #BCEC30;
+  display: flex;
+  flex-direction: row;
+  gap: 102px;
+  align-items: center;
+  text-wrap: nowrap;
+  padding: 0 30px 0 50px;
+}
+.site__txt {
+  font-size: 30px;
+}
+
+.aboutGames {
+  background-color: #202027;
+}
+
+.container {
+  padding: 95px 120px 50px 120px;
+  display: flex;
+  flex-direction: column;
+}
+.container__title {
+  font-size: 64px;
+  margin-bottom: 24px;
+  color: #fff;
+}
+.container__desc {
+  font-size: 24px;
+  margin-bottom: 72px;
+  color: #fff;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 32px;
+}
+.cards__card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  grid-column: span 4;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+}
+.card__img {
+  width: 100%;
+  margin-bottom: 32px;
+}
+.card__numberTitle {
+  border-radius: 53px;
+  padding: 10px 16px;
+  margin: 0 0 16px 32px;
+  background-color: #f7f7f7;
+}
+.card__title {
+  margin: 0 0 36px 32px;
+  font-size: 32px;
+}/*# sourceMappingURL=style.css.map */
