@@ -55,7 +55,7 @@
   height: 1130px;
   width: 1074px;
   position: absolute;
-  left: 785px;
+  left: 385px;
   top: -333px;
   z-index: 0;
 }
@@ -142,6 +142,17 @@
 
 .aboutGames {
   background-color: #202027;
+  position: relative;
+}
+
+.games__container {
+  z-index: 1;
+  position: relative;
+}
+.games__container .star-big-one {
+  position: absolute;
+  z-index: 0;
+  right: 0;
 }
 
 .container {
@@ -164,6 +175,16 @@
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 32px;
+}
+.cards .star-11 {
+  position: absolute;
+  top: 770px;
+  left: 25px;
+}
+.cards .star-12 {
+  position: absolute;
+  top: 822px;
+  left: 40px;
 }
 .cards__column {
   display: grid;
