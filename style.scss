@@ -1,5 +1,6 @@
 @import '_root.scss';
 
+
 *{
     margin: 0;
     padding: 0;
@@ -24,6 +25,10 @@
     background-color:$header-color;
     overflow: hidden;
     position: relative;
+
+    .star-mobile{
+        display: none;
+    }
 
     .star-big {
         height: 1130px;
@@ -90,7 +95,7 @@
         z-index: 1;
     }
 
-    &__geeneral-title{
+    &__general-title{
         font-size: 64px;
         margin-bottom: 24px;
     }
@@ -225,3 +230,5 @@
             color: $black-color;
         }
     }
+
+    @import '_adaptiv.scss';
