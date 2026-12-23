@@ -5,24 +5,54 @@
     }
 
     .header {
-
+        height: 700px;
         .star-big {
             display: none;
         }
 
         .star-mobile {
             display: block !important;
-            height: 240px;
-            width: 220px;
+            height: 200px;
+            width: 180px;
             position: absolute;
-            right: 0;
+            right: 0px;
+        }
+
+        .star-two {
+            height: 35px;
+            width: 35px;
+            top: 97px;
+            left: 37px;
+        }
+
+        .star-three {
+            height: 21px;
+            width: 21px;
+            top: 64px;
+            left: 91px;
+        }
+
+        .star-four {
+            top: 580px;
+            left: 303px;
+            height: 41px;
+            width: 39px;
+        }
+
+        .star-five {
+            top: 557px;
+            left: 272px;
+            height: 18px;
+            width: 18px;
         }
     }
 
     .site {
         &__description {
+            height: 371px;
             width: 343px;
-            margin: 196px auto 156px auto;
+            padding: 0 25px;
+            margin: 147px auto 0px auto;
             align-items: center;
             text-align: center;
         }
@@ -34,14 +64,21 @@
         &__text-start {
             width: 100%;
             font-size: 16px;
+            margin-bottom: 36px;
         }
 
         &__letsGoBtn {
             font-size: 16px;
+            height: 55px;
+            width: 100%;
         }
 
         &__txt {
             font-size: 16px;
+        }
+
+        &__nav-menu {
+            height: 52px;
         }
     }
 }
