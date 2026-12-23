@@ -230,19 +230,48 @@
   .aboutGames {
     display: none;
   }
+  .header {
+    height: 700px;
+  }
   .header .star-big {
     display: none;
   }
   .header .star-mobile {
     display: block !important;
-    height: 240px;
-    width: 220px;
+    height: 200px;
+    width: 180px;
     position: absolute;
-    right: 0;
+    right: 0px;
+  }
+  .header .star-two {
+    height: 35px;
+    width: 35px;
+    top: 97px;
+    left: 37px;
+  }
+  .header .star-three {
+    height: 21px;
+    width: 21px;
+    top: 64px;
+    left: 91px;
+  }
+  .header .star-four {
+    top: 580px;
+    left: 303px;
+    height: 41px;
+    width: 39px;
+  }
+  .header .star-five {
+    top: 557px;
+    left: 272px;
+    height: 18px;
+    width: 18px;
   }
   .site__description {
+    height: 371px;
     width: 343px;
-    margin: 196px auto 156px auto;
+    padding: 0 25px;
+    margin: 147px auto 0px auto;
     align-items: center;
     text-align: center;
   }
@@ -252,11 +281,17 @@
   .site__text-start {
     width: 100%;
     font-size: 16px;
+    margin-bottom: 36px;
   }
   .site__letsGoBtn {
     font-size: 16px;
+    height: 55px;
+    width: 100%;
   }
   .site__txt {
     font-size: 16px;
+  }
+  .site__nav-menu {
+    height: 52px;
   }
 }/*# sourceMappingURL=style.css.map */
